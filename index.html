@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>浮岛直播 · 在 Mac 上看 B 站直播和视频</title>
+  <meta name="description" content="浮岛直播是一款为 Apple 芯片 Mac 制作的非官方 B 站客户端。看直播、刷视频，或把几路直播放进同一个窗口。">
+  <meta name="theme-color" content="#e2f1fc">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header class="wrap" id="top">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="46" height="46">浮岛直播</a>
+    <nav aria-label="站内导航"><a href="#features">功能</a><a href="#versions">更新日志</a><a href="#install">安装帮助</a></nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div class="sky"></div>
+      <div class="intro">
+        <h1 id="headline">直播和视频，<span>一扇窗就够了。</span></h1>
+        <p>为 Mac 做的 B 站客户端。看直播、刷视频，<br class="small">还可以同时追几场比赛。</p>
+        <a class="cta" href="https://github.com/XxhutaoxX/islet-download/releases/download/v1.2.53-188/Islet-1.2.53-188-arm64.dmg">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3q0 3 3 3h10q3 0 3-3v-3"/></svg>
+          下载 Mac 版 <span>67.4 MB</span>
+        </a>
+        <div class="meta">v1.2.53 · Apple 芯片 · macOS 14 或更高版本</div>
+        <a class="notice" href="#install">朋友体验版尚未公证，查看首次打开说明 ↗</a>
+      </div>
+      <div class="viewer" id="features">
+        <div class="screen">
+          <img id="shot" src="room-dark.webp" width="2380" height="1300" alt="浮岛直播间，左侧播放灯塔画面，右侧显示弹幕" fetchpriority="high">
+        </div>
+        <div class="switch" role="group" aria-label="选择功能截图">
+          <button type="button" aria-pressed="true" data-image="room-dark" data-text="在播放器旁查看弹幕，切到小窗也能继续看。" data-alt="直播播放与右侧弹幕栏">直播间</button>
+          <button type="button" aria-pressed="false" data-image="grid-layout-dark" data-text="把多间直播排在一起，拖动边界调整每一路的大小。" data-alt="四路直播与宫格调节工具">多路同看</button>
+          <button type="button" aria-pressed="false" data-image="discover-light" data-text="按分区找直播，切换自己的账号后可查看关注和最近观看。" data-alt="发现直播的分类和推荐卡片">发现直播</button>
+          <button type="button" aria-pressed="false" data-image="video-focus-light" data-text="从直播切到视频，搜索 BV 号，或接着看上次没看完的内容。" data-alt="视频推荐、搜索和观看历史入口">视频</button>
+        </div>
+        <p aria-live="polite" id="detail">在播放器旁查看弹幕，切到小窗也能继续看。</p>
+        <small>应用截图使用演示内容</small>
+      </div>
+    </section>
+    <div class="wrap sections">
+      <section id="install" aria-labelledby="guide">
+        <h2 id="guide">第一次安装</h2>
+        <ol>
+          <li><h3>确认你的 Mac 型号</h3><p>在苹果菜单的「关于本机」中查看芯片和系统版本。仅支持搭载 Apple 芯片的 Mac，系统需为 macOS 14 或更高版本。</p></li>
+          <li><h3>拖入「应用程序」</h3><p>双击下载的 DMG，把浮岛直播拖到右边的文件夹。推出安装盘，再从「应用程序」打开。</p></li>
+          <li><h3>用自己的 B 站账号扫码</h3><p>不登录也能浏览部分内容。登录凭据保存在这台 Mac 的钥匙串中，朋友版默认按账号分开收藏、最近观看和播放进度。</p></li>
+        </ol>
+      </section>
+      <section class="help" aria-labelledby="faq">
+        <h2 id="faq">安装与更新</h2>
+        <details open><summary>首次打开提示无法验证开发者？</summary>
+          <p>朋友体验版未经过 Apple 公证。请先确认来源，只有信任此版本时，才在「系统设置 → 隐私与安全性」中为浮岛直播选择「仍要打开」。如果系统报告有害或文件损坏，请停止安装。<a href="https://support.apple.com/zh-cn/102445">Apple 安全说明 ↗</a></p>
+        </details>
+        <details><summary>以后怎么更新？</summary><p>启动时和使用期间，浮岛会定期读取签名公告。有新版时侧栏会出现提示。点击查看更新说明，下载后退出应用，再拖入「应用程序」替换旧版。菜单里的「检查更新」可以手动检查或关闭自动检查。</p></details>
+        <details><summary>同一台 Mac 可以给多人用吗？</summary><p>每个人都可以用自己的 B 站账号。共用一个 macOS 用户时，浮岛允许切换已保存账号，也会共用部分设置和本地文件。需要完全分开，请使用各自的 macOS 用户。</p></details>
+        <details><summary>如何校验安装包？</summary><p>用「终端」运行 <code>shasum -a 256 </code>，空格后把下载的 DMG 拖入窗口并回车。计算结果应与下面的 SHA-256 一致。</p><code class="hash">b6698549ed4d3a72046ff79ad4a3dceaca40c0f15d092664c8107bdf9d52cf78</code></details>
+      </section>
+    </div>
+    <section class="wrap log" id="versions" aria-labelledby="news">
+      <div class="row"><h2 id="news">更新日志</h2><a href="https://github.com/XxhutaoxX/islet-download/releases">全部版本 ↗</a></div>
+      <article><div><h3>v1.2.53</h3><time>2026-12-25</time></div><p>朋友体验版首次发布。支持 B 站扫码登录、多路直播同看和视频播放。收藏、最近观看和视频进度默认按账号分开保存。发现新版时，侧栏会显示更新提示。</p></article>
+    </section>
+  </main>
+  <footer class="wrap"><span>浮岛直播 · 非官方客户端，与哔哩哔哩无隶属关系</span><a href="#top">回到顶部 ↑</a></footer>
+</body>
+</html>
